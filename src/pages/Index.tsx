@@ -449,11 +449,11 @@ export default function Index() {
               1. title · lookup · relay pills
               2. lookup field + button, relay status on the right */}
         <div className="bg-card border border-border divide-y divide-border">
-          <div className="px-3 py-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 min-w-0">
+          <div className="px-3 py-1.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 min-w-0">
             <div className="leading-none whitespace-nowrap">
               <AnimatedTitle accent="npub" rest="" from="#e8e8ec" to="#c6c6cc" suffixRgba="rgba(232,232,236,0.2)" fontSize="clamp(22px, 3.5vw, 28px)" />
             </div>
-            <span className="shrink-0 rounded-full border border-accent text-accent font-mono text-[10px] leading-none px-2 py-1">lookup</span>
+            <span className="shrink-0 font-sans font-bold tracking-tight leading-none whitespace-nowrap text-white" style={{ fontSize: 'clamp(22px, 3.5vw, 28px)' }}>lookup</span>
             <RelayStats
               urls={['wss://relay.nfunc.xyz']}
               filter={{ kinds: [0], limit: 50 }}
