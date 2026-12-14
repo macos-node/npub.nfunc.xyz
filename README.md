@@ -42,4 +42,4 @@ monochrome one, which is the nfunc.xyz member.
 
 ---
 
-_Sister repos: <https://github.com/macos-node/npub.upleb.uk> · <https://github.com/adjmx/npub.fizx.uk>_
+_Sister repo: <https://github.com/macos-node/npub.upleb.uk> · archived: <https://github.com/adjmx/npub.fizx.uk>_
